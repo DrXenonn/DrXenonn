@@ -1,5 +1,3 @@
-
-
 # Sina Barzegar
 
 **Software Developer | C# / .NET | Backend Engineering**
@@ -36,13 +34,13 @@ I build backend applications and software systems with C# and .NET. My experienc
 
 ### RushLands
 
-\<p align="center">   \<img src="[https://raw.githubusercontent.com/DrXenonn/Rushlands/master/docs/1.png](https://raw.githubusercontent.com/DrXenonn/Rushlands/master/docs/1.png)" width="700" alt="RushLands gameplay"> \</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/DrXenonn/Rushlands/master/docs/1.png" width="700" alt="RushLands gameplay">
+</p>
 
 A multiplayer RTS built with Unity and C#, featuring Steamworks multiplayer, territory control, building upgrades, and an in-game map editor.
 
 **Tech:** Unity · C# · Steamworks
-
-
 
 [Explore the repository and screenshots →](https://github.com/DrXenonn/Rushlands)
 
@@ -50,7 +48,7 @@ A multiplayer RTS built with Unity and C#, featuring Steamworks multiplayer, ter
 
 ### OpenGarden
 
-\<!-- \<p align="center">   \<img src="YOUR_OPENGARDEN_IMAGE_URL" width="700" alt="OpenGarden gameplay"> \</p> -->
+<!-- <p align="center"><img src="YOUR_OPENGARDEN_IMAGE_URL" width="700" alt="OpenGarden gameplay"></p> -->
 
 A multiplayer pixel-art game where every pixel is a plant.
 
@@ -66,7 +64,7 @@ Players share a persistent world, harvest plants for seeds, and use those seeds 
 
 ### Kalamboot
 
-\<!-- \<p align="center">   \<img src="YOUR_KALAMBOOT_IMAGE_URL" width="700" alt="Kalamboot gameplay"> \</p> -->
+<!-- <p align="center"><img src="YOUR_KALAMBOOT_IMAGE_URL" width="700" alt="Kalamboot gameplay"></p> -->
 
 A Persian-language daily word-grouping puzzle.
 
@@ -86,6 +84,6 @@ Players organize 16 words into four groups of four, with four lives available to
 
 ---
 
-\<p align="center">
-&#x20; \<a href="[https://drxenon.itch.io/](https://drxenon.itch.io/)">itch.io\</a>
-\</p>
+<p align="center">
+  <a href="https://drxenon.itch.io/">itch.io</a>
+</p>
