@@ -35,7 +35,7 @@ I build backend applications and software systems with C# and .NET. My experienc
 ### RushLands
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/DrXenonn/Rushlands/master/docs/1.png" width="700" alt="RushLands gameplay">
+  <img src="https://raw.githubusercontent.com/DrXenonn/Rushlands/master/docs/6.png" width="700" alt="RushLands gameplay">
 </p>
 
 A multiplayer RTS built with Unity and C#, featuring Steamworks multiplayer, territory control, building upgrades, and an in-game map editor.
